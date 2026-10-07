@@ -35,7 +35,7 @@ I specialize in transforming complex technical concepts into clear, approachable
   
 *January 2026 – Present*
 
-Create and maintain customer-facing documentation for a large enterprise education platform.
+Create and maintain customer-facing documentation for finance, human resources, and student information platforms. 
 
 **Responsibilities**
 

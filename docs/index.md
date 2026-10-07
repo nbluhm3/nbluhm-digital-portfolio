@@ -48,8 +48,7 @@ hide:
 
       <p>
         I have 8 years of experience documenting SaaS software products like Identity
-        Access Management (IAM) and cybersecurity products, enterprise
-        resource planning systems, student information systems, philanthropy
+        Access Management (IAM) and cybersecurity products, finance and human resources software, student information systems, philanthropy
         tools, website builders, and streaming platforms.
       </p>
 

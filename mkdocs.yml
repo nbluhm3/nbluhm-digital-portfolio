@@ -40,7 +40,9 @@ nav:
       - Gloo Impact UX Writing: projects/gloo-impact-uxwriting.md
       - Gloo Microsite Generator Help Center: projects/gloo-microsite.md
       - API Documentation: projects/api-doc.md
-      - Assessment Studio: projects/assessment-studio.md
+      - Assessment Studio Guide: projects/assessment-studio.md
+      - SSH Key Blog Post: projects/ssh-key-blog-post.md
+      - Identity Security White Paper: projects/identity-security-white-paper.md
   - Contact: contact.md
     
 
