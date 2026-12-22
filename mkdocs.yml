@@ -34,7 +34,7 @@ nav:
   - Resume: resume.md
   - Portfolio:
       - Conditional Access Policies Guide: projects/conditional-access-policies.md
-      - AWS Red Shift Integration Guide: projects/aws-redshift-integration.md
+      - Amazon Redshift Integration Guide: projects/aws-redshift-integration.md
       - SAML Troubleshooting Guide: projects/saml-troubleshooting.md
       - ĒMA Trellis Documentation Suite: projects/ema-trellis-app.md
       - Gloo Impact UX Writing: projects/gloo-impact-uxwriting.md

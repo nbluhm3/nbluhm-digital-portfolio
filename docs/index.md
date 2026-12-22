@@ -24,7 +24,7 @@ hide:
       <div class="portfolio-hero__accent"></div>
 
       <div class="portfolio-hero__buttons">
-        <a href="#featured-work" class="md-button md-button--primary">
+        <a href="#featured-projects" class="md-button md-button--primary">
           Explore my work →
         </a>
 

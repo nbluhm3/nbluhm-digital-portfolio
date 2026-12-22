@@ -288,6 +288,7 @@
     flex-direction: column;
     align-items: flex-start;
   }
+}
 
 /* -------------------------
    Contact Page
@@ -345,6 +346,22 @@
   margin-top: 1rem;
   color: #009688;
   font-size: 1.2rem;
+}
+
+
+/* Dark mode */
+
+[data-md-color-scheme="slate"] .contact-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+[data-md-color-scheme="slate"] .contact-thanks {
+  background: rgba(0, 150, 136, 0.15);
+}
+
+[data-md-color-scheme="slate"] .contact-thanks strong {
+  color: #9fd7d1;
 }
 
 
