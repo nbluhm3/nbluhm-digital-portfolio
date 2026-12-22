@@ -3,7 +3,7 @@ hide:
   - toc
 ---
 
-# Release Tracking with ChatGPT
+# Increasing Productivity with ChatGPT
 
 ![ChatGPT turning a weekly release email into a spreadsheet](../images/ai-release-tracking-screenshot.png)
 
@@ -44,7 +44,7 @@ I developed a workflow that uses ChatGPT to turn the release email into a spread
 - Gave the team earlier access to the tracker so they could start updating help articles sooner.
 - Kept a manual accuracy check in the workflow.
 
-I later cut this to about five minutes. See [Release Tracker Automation](release-tracker-automation.md).
+I later cut this to about five minutes. See [Improving Workflows with Claude Code](release-tracker-automation.md).
 
 </div>
 

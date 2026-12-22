@@ -3,13 +3,13 @@ hide:
   - toc
 ---
 
-# Release Tracker Automation
+# Improving Workflows with Claude Code
 
 ![Claude Code session and the Release Tracker menu in Google Sheets](../images/release-tracker-automation-screenshot.png)
 
 When Focus School Software switched software management tools, our weekly product updates started arriving in a spreadsheet. However, the spreadsheet required a lot of formatting to get it ready for the technical writing team.
 
-This project builds on my earlier [release tracking workflow with ChatGPT](ai-release-tracking.md).
+This project builds on my earlier project, [Increasing Productivity with ChatGPT](ai-release-tracking.md).
 
 ## At a Glance
 

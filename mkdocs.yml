@@ -37,8 +37,8 @@ nav:
   - Home: index.md
   - Resume: resume.md
   - Portfolio:
-      - Release Tracking with ChatGPT: projects/ai-release-tracking.md
-      - Release Tracker Automation: projects/release-tracker-automation.md
+      - Increasing Productivity with ChatGPT: projects/ai-release-tracking.md
+      - Improving Workflows with Claude Code: projects/release-tracker-automation.md
       - Conditional Access Policies Guide: projects/conditional-access-policies.md
       - Amazon Redshift Integration Guide: projects/aws-redshift-integration.md
       - SAML Troubleshooting Guide: projects/saml-troubleshooting.md

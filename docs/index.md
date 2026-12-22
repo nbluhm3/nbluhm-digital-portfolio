@@ -44,7 +44,7 @@ hide:
 
       <p>
         I create clear, user-centered documentation that helps people
-        (and AI) understand and confidently use complex software.
+        and AI confidently use complex software.
       </p>
 
       <p>
@@ -63,9 +63,9 @@ hide:
 
 <div class="grid cards featured" markdown>
 
--   ![Release Tracker Automation preview](images/release-tracker-automation-screenshot.png){ loading=lazy }
+-   ![Improving Workflows with Claude Code preview](images/release-tracker-automation-screenshot.png){ loading=lazy }
 
-    **Release Tracker Automation**
+    **Improving Workflows with Claude Code**
 
     ---
 
@@ -83,15 +83,15 @@ hide:
 
     [View the project →](projects/conditional-access-policies.md)
 
--   ![Gloo Impact UX Writing preview](images/gloo-impact-screenshot.png){ loading=lazy }
+-   ![Amazon Redshift Integration preview](images/aws-redshift-screenshot.png){ loading=lazy }
 
-    **Gloo Impact UX Writing**
+    **Amazon Redshift Integration**
 
     ---
 
-    UX writing and onboarding content designed to build user trust, reduce friction, and guide nonprofit organizations through sensitive workflows.
+    A rewritten SAML/SSO setup guide for IT administrators, based on completing the integration firsthand and validating the details with engineers.
 
-    [View the project →](projects/gloo-impact-uxwriting.md)
+    [View the project →](projects/aws-redshift-integration.md)
 
 -   ![ĒMA Trellis App preview](images/ema-screenshot.png){ loading=lazy }
 
