@@ -63,6 +63,16 @@ hide:
 
 <div class="grid cards featured" markdown>
 
+-   ![Release Tracker Automation preview](images/release-tracker-automation-screenshot.png){ loading=lazy }
+
+    **Release Tracker Automation**
+
+    ---
+
+    A Google Apps Script, built with Claude Code, that helped cut weekly spreadsheet prep for the technical writing team from about two hours to five minutes.
+
+    [View the project →](projects/release-tracker-automation.md)
+
 -   ![Conditional Access Policies preview](images/ca-policies-screenshot.png){ loading=lazy }
 
     **Conditional Access Policies**
@@ -102,6 +112,16 @@ hide:
     A comprehensive documentation project covering assessment creation, question authoring, delivery, reporting, sharing, and platform configuration.
 
     [View the project →](projects/assessment-studio.md)
+
+-   ![Dream Journal API Reference preview](images/dream-journal-api-screenshot.png){ loading=lazy }
+
+    **Dream Journal API Reference**
+
+    ---
+
+    Developer documentation for a personal web app, covering three endpoints with parameters, errors, and realistic sample requests and responses.
+
+    [View the project →](projects/dream-journal-api.md)
 
 </div>
 
