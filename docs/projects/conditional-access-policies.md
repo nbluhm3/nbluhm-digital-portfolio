@@ -1,3 +1,8 @@
+---
+hide:
+  - toc
+---
+
 # Conditional Access Policies Documentation
 
 ![Conditional Access Policies](../images/ca-policies-screenshot.png)
@@ -21,7 +26,9 @@ I partnered closely with the product team throughout development to create docum
 | **Primary Skills** | Cross-Functional Collaboration, Feature Documentation, Agile Documentation, Information Architecture, Technical Writing, UX Writing, SME Interviews, Product Documentation, Technical Editing, Plain-Language Writing |
 | **Tools** | Google Docs, Salesforce Knowledge, Jira, Figma, Snagit |
 
----
+<div class="project-boxes" markdown>
+
+<div class="project-box" markdown>
 
 ## My Role
 
@@ -38,7 +45,9 @@ My responsibilities included:
 - Reviewing and refining UI text for clarity and consistency
 - Updating documentation as the feature evolved
 
----
+</div>
+
+<div class="project-box" markdown>
 
 ## Results
 
@@ -48,3 +57,7 @@ This project delivered documentation that:
 - Helped administrators understand both the purpose and configuration of Conditional Access Policies
 - Supported product adoption through clear explanations and practical guidance
 - Reflected ongoing collaboration with engineering, UX, and product teams throughout development
+
+</div>
+
+</div>

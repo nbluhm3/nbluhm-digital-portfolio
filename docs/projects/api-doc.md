@@ -1,3 +1,8 @@
+---
+hide:
+  - toc
+---
+
 # API Reference Documentation
 
 ![API Documentation](../images/api-doc-screenshot.png)
@@ -17,7 +22,9 @@ As part of a professional development course, I completed an API documentation p
 | **Primary Skills** | API Documentation, Technical Research, Information Architecture, Developer Documentation |
 | **Tools** | Google Docs, Markdown, REST APIs |
 
----
+<div class="project-boxes" markdown>
+
+<div class="project-box" markdown>
 
 ## My Role
 
@@ -33,8 +40,9 @@ My responsibilities included:
 - Clarifying validation rules and API constraints
 - Structuring the documentation using common API documentation conventions
 
+</div>
 
----
+<div class="project-box" markdown>
 
 ## Results
 
@@ -45,3 +53,7 @@ This project produced a complete API reference that:
 - Explained authentication requirements and endpoint constraints.
 - Organized technical information into a consistent, developer-friendly structure.
 - Demonstrated my ability to adapt my writing style for a developer audience.
+
+</div>
+
+</div>

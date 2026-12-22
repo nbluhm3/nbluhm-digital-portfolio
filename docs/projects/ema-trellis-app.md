@@ -1,3 +1,8 @@
+---
+hide:
+  - toc
+---
+
 # ĒMA Trellis Documentation Suite
 
 ![ĒMA User Guides](../images/ema-screenshot.png)
@@ -25,8 +30,9 @@ I was responsible for creating a complete documentation suite that included:
 | **Primary Skills** | Audience Analysis, Information Architecture, Technical Writing, Content Strategy |
 | **Tools** | Google Docs, Snagit, Loom, ChatGPT |
 
----
+<div class="project-boxes" markdown>
 
+<div class="project-box" markdown>
 
 ## My Role
 
@@ -41,7 +47,9 @@ My responsibilities included:
 - Organizing documentation so users could quickly find relevant information
 - Maintaining consistent language, formatting, and structure across all deliverables
 
----
+</div>
+
+<div class="project-box" markdown>
 
 ## Results
 
@@ -52,3 +60,7 @@ This project delivered:
 - Approximately 150 tutorial videos demonstrating key workflows
 - A consistent documentation experience across all user roles
 - Resources that helped staff and volunteers learn the platform efficiently while supporting the organization's mission
+
+</div>
+
+</div>

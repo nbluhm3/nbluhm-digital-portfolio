@@ -1,114 +1,88 @@
 /* ==========================================
-   HOMEPAGE HERO
+   COLORS & TYPE
+   Black and white, matching the PDF portfolio:
+   Oswald headings, DM Sans text, Lora accents.
    ========================================== */
 
-.portfolio-hero {
-  width: 100vw;
+:root {
+  --font-display: "Oswald", "Arial Narrow", sans-serif;
+  --font-accent: "Lora", Georgia, serif;
 
-  margin-left: calc(50% - 50vw);
-  margin-right: calc(50% - 50vw);
-
-  /* Pull hero up through MkDocs' default top spacing */
-  margin-top: -2.5rem;
-
-  background: #ffffff;
-  overflow: hidden;
+  --banner-bg: #1a1a1a;
+  --mat: #f3f4f6;
 }
 
+[data-md-color-scheme="default"] {
+  --ink: #000000;
+  --paper: #ffffff;
 
-/* ==========================================
-   GEOMETRIC PATTERN
-   ========================================== */
-
-.portfolio-hero__pattern {
-  position: relative;
-  width: 100%;
-  height: 310px;
-
-  background-image: url("../images/resume-header-3.png");
-  background-repeat: no-repeat;
-  background-position: center top;
-  background-size: cover;
+  --md-primary-fg-color: #1a1a1a;
+  --md-primary-fg-color--light: #333333;
+  --md-primary-fg-color--dark: #000000;
+  --md-primary-bg-color: #ffffff;
+  --md-primary-bg-color--light: rgba(255, 255, 255, 0.7);
+  --md-accent-fg-color: #000000;
+  --md-accent-fg-color--transparent: rgba(0, 0, 0, 0.08);
+  --md-accent-bg-color: #ffffff;
+  --md-typeset-a-color: #000000;
+  --md-default-fg-color: #1a1a1a;
+  --md-default-fg-color--light: #555555;
 }
 
+[data-md-color-scheme="slate"] {
+  --ink: #ffffff;
+  --paper: #111111;
 
-/* Fade geometric pattern into white */
-.portfolio-hero__pattern::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-
-  background: linear-gradient(
-    to bottom,
-    rgba(255, 255, 255, 0) 0%,
-    rgba(255, 255, 255, 0.08) 38%,
-    rgba(255, 255, 255, 0.4) 65%,
-    rgba(255, 255, 255, 0.82) 86%,
-    #ffffff 100%
-  );
+  --md-default-bg-color: #111111;
+  --md-default-fg-color: #f2f2f2;
+  --md-default-fg-color--light: #b5b5b5;
+  --md-primary-fg-color: #000000;
+  --md-primary-fg-color--light: #333333;
+  --md-primary-fg-color--dark: #000000;
+  --md-primary-bg-color: #ffffff;
+  --md-primary-bg-color--light: rgba(255, 255, 255, 0.7);
+  --md-accent-fg-color: #ffffff;
+  --md-accent-fg-color--transparent: rgba(255, 255, 255, 0.12);
+  --md-accent-bg-color: #000000;
+  --md-typeset-a-color: #ffffff;
+  --md-footer-bg-color: #000000;
+  --md-footer-bg-color--dark: #000000;
 }
 
-
-/* ==========================================
-   HERO CONTENT
-   ========================================== */
-
-.portfolio-hero__content {
-  width: min(1450px, calc(100% - 6rem));
-  margin: -1.5rem auto 0;
-
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: 6rem;
-
-  position: relative;
-  z-index: 2;
-
-  padding: 1rem 0 6rem;
-}
-
-
-/* ==========================================
-   LEFT COLUMN
-   ========================================== */
-
-.portfolio-hero__left {
-  padding-right: 1rem;
-}
-
-.portfolio-hero__eyebrow {
-  margin: 0 0 1.3rem;
-
-  font-size: 0.88rem;
+.md-typeset h1,
+.md-typeset h2 {
+  font-family: var(--font-display);
   font-weight: 700;
-  letter-spacing: 0.12em;
   text-transform: uppercase;
-
-  color: #007f74;
+  color: var(--ink);
 }
 
-.portfolio-hero__left h1 {
-  margin: 0;
-
-  max-width: 720px;
-
-  font-size: clamp(3rem, 5vw, 5rem);
-  line-height: 1.05;
-  font-weight: 400;
-  letter-spacing: -0.025em;
-
-  color: #173f3c;
+.md-typeset h2 {
+  font-size: 1.35rem;
+  letter-spacing: 0.06em;
 }
 
-.portfolio-hero__accent {
-  width: 62px;
-  height: 4px;
+.md-typeset h3 {
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
 
-  margin-top: 2rem;
-  margin-bottom: 2rem;
+/* Links are no longer colored, so underline them */
+.md-content .md-typeset a:not(.md-button) {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
 
-  background: #9fd7d1;
-  border-radius: 999px;
+.md-content .md-typeset a:not(.md-button):hover {
+  text-decoration-thickness: 2px;
+}
+
+.md-header__topic:first-child,
+.md-tabs__link {
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
 
@@ -116,263 +90,413 @@
    BUTTONS
    ========================================== */
 
+.md-typeset .md-button {
+  padding: 0.7rem 1.4rem;
+
+  border: 3px solid var(--ink);
+  border-radius: 0;
+
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+
+  color: var(--ink);
+}
+
+.md-typeset .md-button--primary,
+.md-typeset .md-button:hover,
+.md-typeset .md-button:focus {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+
+.md-typeset .md-button--primary:hover,
+.md-typeset .md-button--primary:focus {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+
+/* ==========================================
+   PAGE TITLE BANNER (every page but Home)
+   ========================================== */
+
+.md-content__inner > h1 {
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 11rem;
+  margin: 0.6rem 0 2rem;
+  padding: 2rem 22%;
+
+  background: var(--banner-bg);
+  color: #ffffff;
+
+  font-size: clamp(1.5rem, 2.6vw, 2.3rem);
+  line-height: 1.25;
+  letter-spacing: 0.03em;
+  text-align: center;
+}
+
+.md-content__inner > h1::before,
+.md-content__inner > h1::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+
+  aspect-ratio: 1;
+
+  background: #ffffff;
+  opacity: 0.8;
+}
+
+.md-content__inner > h1::before {
+  left: 0;
+  -webkit-mask: url("../images/wave-left.svg") left top / 100% 100% no-repeat;
+  mask: url("../images/wave-left.svg") left top / 100% 100% no-repeat;
+}
+
+.md-content__inner > h1::after {
+  right: 0;
+  -webkit-mask: url("../images/wave-right.svg") right top / 100% 100% no-repeat;
+  mask: url("../images/wave-right.svg") right top / 100% 100% no-repeat;
+}
+
+
+/* ==========================================
+   PROJECT PAGES
+   ========================================== */
+
+/* Light mat keeps the device mockups visible in dark mode */
+.md-content__inner > p > img,
+.featured img {
+  display: block;
+  background: var(--mat);
+}
+
+.md-content__inner > p > img {
+  width: 100%;
+  padding: 1rem;
+}
+
+.md-typeset table:not([class]) {
+  border: 3px solid var(--ink);
+  border-radius: 0;
+  font-size: 0.72rem;
+}
+
+/* "At a Glance" tables have a blank header row */
+.md-typeset table:not([class]) thead:has(th:empty) {
+  display: none;
+}
+
+.project-boxes,
+.contact-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 2.5rem 0;
+}
+
+.project-box,
+.contact-card {
+  padding: 1.5rem;
+  border: 3px solid var(--ink);
+}
+
+.project-box > :first-child,
+.contact-card > :first-child {
+  margin-top: 0;
+}
+
+.project-box > :last-child,
+.contact-card > :last-child {
+  margin-bottom: 0;
+}
+
+
+/* ==========================================
+   HOMEPAGE HERO
+   ========================================== */
+
+.portfolio-hero {
+  position: relative;
+  overflow: hidden;
+
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+
+  /* Pull hero up through MkDocs' default top spacing */
+  margin-top: -2.5rem;
+
+  background: linear-gradient(170deg, #f1f2f5, #ffffff);
+}
+
+[data-md-color-scheme="slate"] .portfolio-hero {
+  background: var(--banner-bg);
+}
+
+.portfolio-hero__wave {
+  position: absolute;
+  background: var(--ink);
+  pointer-events: none;
+}
+
+.portfolio-hero__wave--left {
+  top: 0;
+  left: 0;
+  width: min(30vw, 24rem);
+  aspect-ratio: 1;
+
+  -webkit-mask: url("../images/wave-left.svg") left top / contain no-repeat;
+  mask: url("../images/wave-left.svg") left top / contain no-repeat;
+}
+
+.portfolio-hero__wave--right {
+  right: 0;
+  bottom: 0;
+  width: min(27vw, 21rem);
+  aspect-ratio: 2 / 3;
+
+  -webkit-mask: url("../images/wave-tall.svg") right bottom / contain no-repeat;
+  mask: url("../images/wave-tall.svg") right bottom / contain no-repeat;
+}
+
+.portfolio-hero__content {
+  position: relative;
+
+  width: min(38rem, calc(100% - 3rem));
+  margin: 0 auto;
+  padding: 5.5rem 0 4rem;
+
+  text-align: center;
+}
+
+.portfolio-hero__left {
+  padding: 2rem 1.5rem 2.2rem;
+  border: 4px solid var(--ink);
+  background: rgba(255, 255, 255, 0.85);
+}
+
+[data-md-color-scheme="slate"] .portfolio-hero__left {
+  background: rgba(26, 26, 26, 0.85);
+}
+
+.md-typeset .portfolio-hero__eyebrow {
+  margin: 0 0 0.8rem;
+
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+
+  color: var(--ink);
+}
+
+.md-typeset .portfolio-hero__left h1 {
+  margin: 0;
+
+  font-size: clamp(1.45rem, 4.2vw, 2.6rem);
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+}
+
+.portfolio-hero__accent {
+  display: none;
+}
+
 .portfolio-hero__buttons {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.8rem;
+}
+
+.md-typeset .portfolio-hero__buttons .md-button {
+  margin: 0;
+}
+
+.portfolio-hero__right {
+  max-width: 30rem;
+  margin: 2.2rem auto 0;
+
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.md-typeset .portfolio-hero__hello {
+  margin: 0 0 1rem;
+
+  font-family: var(--font-accent);
+  font-size: 1.5rem;
+  line-height: 1.3;
+
+  color: var(--ink);
+}
+
+/* Emoji in black and white */
+.portfolio-hero__hello,
+.contact-card h2 {
+  filter: grayscale(1);
+}
+
+
+/* ==========================================
+   HOMEPAGE SECTIONS
+   ========================================== */
+
+.md-typeset #featured-projects,
+.md-typeset .skills-band > h2 {
+  margin: 3rem 0 1.5rem;
+
+  font-size: 1.8rem;
+  text-align: center;
+}
+
+/* Clear the sticky header when the hero button jumps here */
+.md-typeset #featured-projects {
+  scroll-margin-top: 4.5rem;
+}
+
+.md-typeset .grid.cards.featured {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.md-typeset .grid.cards.featured > ul > li {
+  border: 3px solid var(--ink);
+  border-radius: 0;
+  padding: 1.2rem;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.md-typeset .grid.cards.featured > ul > li:hover {
+  background: var(--ink);
+  color: var(--paper);
+  box-shadow: none;
+}
+
+.md-typeset .grid.cards.featured > ul > li:hover a {
+  color: var(--paper);
+}
+
+.md-typeset .grid.cards.featured > ul > li > p:first-child {
+  margin: -1.2rem -1.2rem 1.2rem;
+}
+
+.featured img {
+  width: 100%;
+  border-bottom: 3px solid var(--ink);
+}
+
+.featured strong,
+.skills-band strong {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.skills-band {
+  width: 100vw;
+  margin: 4rem calc(50% - 50vw) -1.2rem;
+  padding: 0.5rem max(1.5rem, calc(50vw - 29.5rem)) 3.5rem;
+
+  background: var(--banner-bg);
+  color: #ffffff;
+}
+
+.md-typeset .skills-band > h2 {
+  color: #ffffff;
+}
+
+.md-typeset .skills-band .grid.cards {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
 }
 
-.portfolio-hero__buttons .md-button {
-  margin: 0;
-
-  padding: 0.75rem 1.35rem;
-
-  border-radius: 0.35rem;
-  font-weight: 600;
+.md-typeset .skills-band .grid.cards > ul > li {
+  border: 2px solid #ffffff;
+  border-radius: 0;
 }
 
-.portfolio-hero__buttons .md-button--primary {
-  background: #008b80;
-  border-color: #008b80;
-}
-
-.portfolio-hero__buttons .md-button--primary:hover {
-  background: #006f67;
-  border-color: #006f67;
+.md-typeset .skills-band .grid.cards > ul > li:hover {
+  box-shadow: none;
 }
 
 
 /* ==========================================
-   RIGHT COLUMN
+   CONTACT PAGE
    ========================================== */
-
-.portfolio-hero__right {
-  position: relative;
-
-  max-width: 680px;
-
-  padding-left: 3rem;
-
-  font-size: 1.08rem;
-  line-height: 1.7;
-
-  color: #2f3437;
-}
-
-
-/* Vertical divider */
-.portfolio-hero__right::before {
-  content: "";
-  position: absolute;
-
-  left: 0;
-  top: 0.3rem;
-  bottom: 0.3rem;
-
-  width: 1px;
-
-  background: #c8e4e0;
-}
-
-.portfolio-hero__hello {
-  margin-top: 0;
-  margin-bottom: 1.5rem;
-
-  font-size: 1.55rem;
-  line-height: 1.3;
-  font-weight: 500;
-
-  color: #202428;
-}
-
-.portfolio-hero__right p {
-  margin-bottom: 1.4rem;
-}
-
-
-/* ==========================================
-   TABLET
-   ========================================== */
-
-@media screen and (max-width: 1100px) {
-
-  .portfolio-hero__content {
-    width: min(100% - 3rem, 1000px);
-    gap: 3rem;
-  }
-
-  .portfolio-hero__left h1 {
-    font-size: clamp(2.7rem, 5vw, 4rem);
-  }
-
-  .portfolio-hero__right {
-    padding-left: 2rem;
-  }
-
-}
-
-
-/* ==========================================
-   MOBILE
-   ========================================== */
-
-@media screen and (max-width: 800px) {
-
-  .portfolio-hero__pattern {
-    height: 210px;
-    background-size: auto 210px;
-  }
-
-  .portfolio-hero__content {
-    width: calc(100% - 3rem);
-
-    grid-template-columns: 1fr;
-    gap: 3rem;
-
-    margin-top: -0.5rem;
-    padding-bottom: 4rem;
-  }
-
-  .portfolio-hero__left {
-    padding-right: 0;
-  }
-
-  .portfolio-hero__left h1 {
-    font-size: clamp(2.6rem, 10vw, 4rem);
-  }
-
-  .portfolio-hero__right {
-    max-width: none;
-
-    padding-left: 0;
-    padding-top: 2rem;
-  }
-
-  .portfolio-hero__right::before {
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: auto;
-
-    width: 70px;
-    height: 1px;
-  }
-
-}
-
-
-/* ==========================================
-   SMALL MOBILE
-   ========================================== */
-
-@media screen and (max-width: 500px) {
-
-  .portfolio-hero__pattern {
-    height: 170px;
-    background-size: auto 170px;
-  }
-
-  .portfolio-hero__content {
-    width: calc(100% - 2rem);
-  }
-
-  .portfolio-hero__eyebrow {
-    font-size: 0.75rem;
-  }
-
-  .portfolio-hero__left h1 {
-    font-size: 2.65rem;
-  }
-
-  .portfolio-hero__buttons {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-}
-
-/* -------------------------
-   Contact Page
-------------------------- */
-
-.contact-cards {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 2rem;
-  margin-top: 3rem;
-  margin-bottom: 3rem;
-}
-
-
-/* Individual contact cards */
-
-.contact-card {
-  background: #ffffff;
-  padding: 2.5rem;
-  border-radius: 1rem;
-  border: 1px solid rgba(0, 0, 0, 0.05);
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
-}
-
-.contact-card h2 {
-  margin-top: 0;
-  margin-bottom: 1rem;
-}
-
-.contact-card p {
-  margin-bottom: 1.5rem;
-}
-
-
-/* Thank-you section */
 
 .contact-thanks {
-  margin-top: 4rem;
-  padding: 2rem 2.5rem;
-  background: #eef8f6;
-  border-radius: 1rem;
+  margin-top: 2.5rem;
+  padding: 1.5rem 2rem;
+
+  background: var(--banner-bg);
+  color: #ffffff;
 }
 
-.contact-thanks h3 {
+.md-typeset .contact-thanks h3 {
   margin-top: 0;
-  margin-bottom: 0.5rem;
-}
 
-.contact-thanks p {
-  margin-bottom: 0.5rem;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
 
 .contact-thanks strong {
-  display: block;
-  margin-top: 1rem;
-  color: #009688;
-  font-size: 1.2rem;
+  font-family: var(--font-accent);
+  font-size: 1rem;
+  font-weight: 400;
 }
 
 
-/* Dark mode */
-
-[data-md-color-scheme="slate"] .contact-card {
-  background: rgba(255, 255, 255, 0.05);
-  border-color: rgba(255, 255, 255, 0.12);
-}
-
-[data-md-color-scheme="slate"] .contact-thanks {
-  background: rgba(0, 150, 136, 0.15);
-}
-
-[data-md-color-scheme="slate"] .contact-thanks strong {
-  color: #9fd7d1;
-}
-
-
-/* Mobile */
+/* ==========================================
+   SMALLER SCREENS
+   ========================================== */
 
 @media screen and (max-width: 800px) {
-  .contact-cards {
-    grid-template-columns: 1fr;
+
+  .project-boxes,
+  .contact-cards,
+  .md-typeset .grid.cards.featured,
+  .md-typeset .skills-band .grid.cards {
+    grid-template-columns: minmax(0, 1fr);
   }
 
-  .contact-card {
-    padding: 2rem;
+  .md-content__inner > h1 {
+    min-height: 8rem;
+    padding: 1.5rem 1.2rem;
   }
+
+  .md-content__inner > h1::before,
+  .md-content__inner > h1::after {
+    opacity: 0.3;
+  }
+
+  .portfolio-hero__content {
+    padding: 6rem 0 3rem;
+  }
+
+  .portfolio-hero__wave--left {
+    width: 11rem;
+  }
+
+  .portfolio-hero__wave--right {
+    width: 10rem;
+    opacity: 0.2;
+  }
+
 }

@@ -1,3 +1,8 @@
+---
+hide:
+  - toc
+---
+
 # Amazon Redshift Integration Guide
 
 ![AWS Redshift](../images/aws-redshift-screenshot.png)
@@ -19,7 +24,9 @@ I completed the integration myself to understand the user experience firsthand, 
 | **Primary Skills** | Technical Research, Information Architecture, SME Collaboration, Technical Writing |
 | **Tools** | Google Docs, Salesforce Knowledge, Jira, Snagit, AWS Redshift |
 
----
+<div class="project-boxes" markdown>
+
+<div class="project-box" markdown>
 
 ## My Role
 
@@ -34,7 +41,9 @@ My responsibilities included:
 - Rewriting procedures for greater clarity and accuracy
 - Improving explanations around complex configuration steps
 
----
+</div>
+
+<div class="project-box" markdown>
 
 ## Results
 
@@ -44,3 +53,7 @@ This project produced documentation that:
 - Reduced ambiguity in a complex configuration process
 - Improved confidence for administrators implementing the connector
 - Provided engineers with documentation they could trust to accurately represent the product
+
+</div>
+
+</div>

@@ -1,3 +1,8 @@
+---
+hide:
+  - toc
+---
+
 # SSH Key Blog Post
 
 ![SSH Key Blog](../images/ssh-key-blog-post.png)
@@ -23,7 +28,9 @@ The article became one of JumpCloud's highest-performing blog posts and continue
 | **Primary Skills** | Technical Research, Technical Writing, SEO Writing, SME Collaboration, Plain-Language Writing, Content Strategy, Technical Editing |
 | **Tools** | WordPress, Google Search Console, Google Analytics |
 
----
+<div class="project-boxes" markdown>
+
+<div class="project-box" markdown>
 
 ## My Role
 
@@ -39,7 +46,9 @@ My responsibilities included:
 - Incorporating peer and SME feedback
 - Publishing the completed article to the JumpCloud blog using WordPress
 
----
+</div>
+
+<div class="project-box" markdown>
 
 ## Results
 
@@ -50,3 +59,7 @@ The article became one of JumpCloud's strongest-performing pieces of educational
 - Earned a high-authority backlink from an industry leader
 - Expanded JumpCloud's educational content around SSH key management
 - Turned independent technical research into content that attracted sustained organic traffic
+
+</div>
+
+</div>

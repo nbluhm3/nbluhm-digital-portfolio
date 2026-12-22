@@ -6,7 +6,8 @@ hide:
 
 <div class="portfolio-hero">
 
-  <div class="portfolio-hero__pattern"></div>
+  <div class="portfolio-hero__wave portfolio-hero__wave--left"></div>
+  <div class="portfolio-hero__wave portfolio-hero__wave--right"></div>
 
   <div class="portfolio-hero__content">
 
@@ -60,9 +61,11 @@ hide:
 
 <h2 id="featured-projects">Featured Projects</h2>
 
-<div class="grid cards" markdown>
+<div class="grid cards featured" markdown>
 
--   **Conditional Access Policies**
+-   ![Conditional Access Policies preview](images/ca-policies-screenshot.png){ loading=lazy }
+
+    **Conditional Access Policies**
 
     ---
 
@@ -70,7 +73,9 @@ hide:
 
     [View the project →](projects/conditional-access-policies.md)
 
--   **Gloo Impact UX Writing**
+-   ![Gloo Impact UX Writing preview](images/gloo-impact-screenshot.png){ loading=lazy }
+
+    **Gloo Impact UX Writing**
 
     ---
 
@@ -78,7 +83,9 @@ hide:
 
     [View the project →](projects/gloo-impact-uxwriting.md)
 
--   **ĒMA Trellis App**
+-   ![ĒMA Trellis App preview](images/ema-screenshot.png){ loading=lazy }
+
+    **ĒMA Trellis App**
 
     ---
 
@@ -86,7 +93,9 @@ hide:
 
     [View the project →](projects/ema-trellis-app.md)
 
--   **Assessment Studio**
+-   ![Assessment Studio preview](images/assessment-studio-screenshot.png){ loading=lazy }
+
+    **Assessment Studio**
 
     ---
 
@@ -96,7 +105,7 @@ hide:
 
 </div>
 
----
+<div class="skills-band" markdown>
 
 ## What I bring to a documentation team
 
@@ -117,5 +126,7 @@ hide:
 -   **Documentation operations**
 
     Experience working with Jira, SMEs, release cycles, reviews, version control, and docs-as-code tools.
+
+</div>
 
 </div>

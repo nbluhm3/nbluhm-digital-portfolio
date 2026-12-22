@@ -1,3 +1,8 @@
+---
+hide:
+  - toc
+---
+
 # Identity Security White Paper
 
 ![Identity Security White Paper](../images/identity-security-white-paper.png)
@@ -21,7 +26,9 @@ The project required transforming complex technical information and research int
 | **Primary Skills** | Technical Research, Long-Form Writing, Cybersecurity Content, SME Collaboration, Thought Leadership, Plain-Language Writing, Technical Editing, Content Strategy |
 | **Tools** | Google Docs |
 
----
+<div class="project-boxes" markdown>
+
+<div class="project-box" markdown>
 
 ## My Role
 
@@ -39,7 +46,9 @@ My responsibilities included:
 - Incorporating SME and stakeholder feedback
 - Preparing the content for publication
 
----
+</div>
+
+<div class="project-box" markdown>
 
 ## Results
 
@@ -50,3 +59,7 @@ The project delivered a long-form cybersecurity resource that:
 - Connected technical security concepts with their business impact
 - Transformed research and SME knowledge into a clear, engaging resource
 - Supported JumpCloud's broader thought-leadership efforts in cybersecurity
+
+</div>
+
+</div>

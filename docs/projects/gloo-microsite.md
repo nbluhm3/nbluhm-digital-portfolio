@@ -1,3 +1,8 @@
+---
+hide:
+  - toc
+---
+
 # Gloo Microsite Generator Help Center
 
 ![Gloo Microsite](../images/gloo-microsite-screenshot.png)
@@ -21,7 +26,9 @@ I designed and built a Help Center in Notion. The goal was to create an organize
 | **Primary Skills** | Information Architecture, Content Strategy, Technical Writing, UX Documentation |
 | **Tools** | Notion, Google Docs, Snagit, Microsoft Clipchamp |
 
----
+<div class="project-boxes" markdown>
+
+<div class="project-box" markdown>
 
 ## My Role
 
@@ -36,7 +43,9 @@ My responsibilities included:
 - Simplifying technical language for non-technical audiences
 - Creating screenshots and tutorial videos to reinforce written instructions
 
----
+</div>
+
+<div class="project-box" markdown>
 
 ## Results
 
@@ -46,3 +55,7 @@ This project delivered:
 - A scalable documentation framework for future content
 - Clear task-based guidance that reduced reliance on engineering support
 - Documentation that made a technical tool more approachable for non-technical users through thoughtful organization and visual learning resources
+
+</div>
+
+</div>

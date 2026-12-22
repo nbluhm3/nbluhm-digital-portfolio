@@ -1,3 +1,8 @@
+---
+hide:
+  - toc
+---
+
 # Assessment Studio Documentation
 
 ![Assessment Studio Guide](../images/assessment-studio-screenshot.png)
@@ -17,7 +22,9 @@ As the technical writer responsible for Assessment Studio documentation, I desig
 | **Primary Skills** | Information Architecture, Content Strategy, Technical Writing, SME Collaboration |
 | **Tools** | ScreenSteps, Jira, Google Docs, Assessment Studio, AI |
 
----
+<div class="project-boxes" markdown>
+
+<div class="project-box" markdown>
 
 ## My Role
 
@@ -35,7 +42,9 @@ My responsibilities included:
 - Identifying documentation gaps and opportunities for improvement
 - Maintaining consistency across hundreds of pages of documentation
 
----
+</div>
+
+<div class="project-box" markdown>
 
 ## Results
 
@@ -49,3 +58,7 @@ Highlights included:
 - Consistent updates alongside product releases
 - User-focused guidance that simplified complex educational workflows
 - Documentation serving administrators, teachers, and district staff with varying levels of technical experience
+
+</div>
+
+</div>

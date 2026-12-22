@@ -2,8 +2,7 @@
 
 ## Technical Writer
 
-📍 Remote (U.S.)  
-📧 nbluhm3@gmail.com  
+Remote (U.S.) | nbluhm3@gmail.com
 
 ---
 

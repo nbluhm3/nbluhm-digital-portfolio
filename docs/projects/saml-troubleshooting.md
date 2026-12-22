@@ -1,3 +1,8 @@
+---
+hide:
+  - toc
+---
+
 # JumpCloud SAML Troubleshooting Guide
 ![SAML Troubleshooting Guide](../images/saml-screenshot.png)
 
@@ -18,7 +23,9 @@ I was tasked with improving the troubleshooting documentation so administrators 
 | **Primary Skills** | Customer Research, Troubleshooting, Information Architecture, Technical Writing, Cross-functional Collaboration |
 | **Tools** | Google Docs, ScreenSteps, Jira, Confluence, Snagit, JumpCloud Admin Portal |
 
----
+<div class="project-boxes" markdown>
+
+<div class="project-box" markdown>
 
 ## My Role
 
@@ -33,7 +40,9 @@ My responsibilities included:
 - Writing step-by-step instructions for both technical and non-technical audiences
 - Reviewing documentation for clarity, accuracy, and usability
 
----
+</div>
+
+<div class="project-box" markdown>
 
 ## Results
 
@@ -43,3 +52,7 @@ This project produced documentation that:
 - Helped users troubleshoot SAML configuration issues more independently
 - Gave Customer Support a reliable resource they could confidently share with customers
 - Made complex authentication concepts easier to understand through clear explanations and task-based guidance
+
+</div>
+
+</div>

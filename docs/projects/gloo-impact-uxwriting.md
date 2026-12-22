@@ -1,3 +1,8 @@
+---
+hide:
+  - toc
+---
+
 # Gloo Impact UX Writing
 
 ![Gloo Impact](../images/gloo-impact-screenshot.png)
@@ -19,7 +24,9 @@ I created emails, tooltips, modal copy, and product tour content that guided use
 | **Primary Skills** | UX Writing, Content Design, User Journey Mapping, Plain-Language Writing |
 | **Tools** | Figma, Google Docs, Slack, Snagit |
 
----
+<div class="project-boxes" markdown>
+
+<div class="project-box" markdown>
 
 ## My Role
 
@@ -35,7 +42,9 @@ My responsibilities included:
 - Ensuring a consistent voice across the onboarding experience
 - Helping users understand the purpose behind sensitive requests
 
----
+</div>
+
+<div class="project-box" markdown>
 
 ## Results
 
@@ -45,3 +54,7 @@ This project delivered:
 - Clear explanations for sensitive verification requirements
 - Consistent messaging across onboarding emails, tooltips, modals, and product tours
 - UX writing that helped users understand both what they needed to do and why they were being asked to do it
+
+</div>
+
+</div>
