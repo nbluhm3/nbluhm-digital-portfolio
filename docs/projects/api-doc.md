@@ -3,13 +3,13 @@ hide:
   - toc
 ---
 
-# API Reference Documentation
+# SoundDate API Reference
 
-![API Documentation](../images/api-doc-screenshot.png)
+![SoundDate API reference](../images/sounddate-api-screenshot.png)
 
-As part of a professional development course, I completed an API documentation project that simulated a real-world developer documentation workflow.
+As part of a Udemy course, I completed an API documentation exercise that modeled real-world developer workflows. The goal was to translate technical requirements for a fictional sound-upload service into clear, accurate, user-friendly API reference documentation.
 
-[Explore the guide](https://drive.google.com/file/d/110adIxhzHdqexMoL-U8D_UlCftUZ_KNY/view){ .md-button .md-button--primary }
+[Explore the API reference](https://sites.google.com/view/sounddate-api-reference/sounddate-api-reference){ .md-button .md-button--primary }
 
 ## At a Glance
 
@@ -20,7 +20,7 @@ As part of a professional development course, I completed an API documentation p
 | **Audience** | Software Developers |
 | **Documentation Type** | API Reference Documentation |
 | **Primary Skills** | API Documentation, Technical Research, Information Architecture, Developer Documentation |
-| **Tools** | Google Docs, Markdown, REST APIs |
+| **Tools** | REST APIs, cURL, JSON, Google Sites |
 
 <div class="project-boxes" markdown>
 
@@ -28,17 +28,7 @@ As part of a professional development course, I completed an API documentation p
 
 ## My Role
 
-I independently created a complete API reference based on the provided technical requirements.
-
-My responsibilities included:
-
-- Organizing endpoint documentation
-- Writing concise endpoint descriptions
-- Documenting headers, parameters, and request bodies
-- Creating realistic sample requests and responses
-- Explaining authentication requirements
-- Clarifying validation rules and API constraints
-- Structuring the documentation using common API documentation conventions
+I analyzed the course's raw requirements and transformed them into a complete API reference section. This included organizing endpoint details, writing concise explanations, and creating sample requests and responses that followed industry-standard patterns.
 
 </div>
 
@@ -46,13 +36,9 @@ My responsibilities included:
 
 ## Results
 
-This project produced a complete API reference that:
-
-- Documented multiple API endpoints using industry-standard conventions.
-- Included realistic request and response examples.
-- Explained authentication requirements and endpoint constraints.
-- Organized technical information into a consistent, developer-friendly structure.
-- Demonstrated my ability to adapt my writing style for a developer audience.
+- Created full API reference documentation for two endpoints, including endpoint descriptions, headers, parameters, request bodies, and step-by-step usage guidance.
+- Wrote clean, realistic sample requests and responses to help developers understand how to interact with the API immediately.
+- Improved clarity around constraints and error handling by documenting file-length limits, valid sort values, and authentication requirements.
 
 </div>
 

@@ -37,13 +37,16 @@ nav:
   - Home: index.md
   - Resume: resume.md
   - Portfolio:
+      - Release Tracking with ChatGPT: projects/ai-release-tracking.md
+      - Release Tracker Automation: projects/release-tracker-automation.md
       - Conditional Access Policies Guide: projects/conditional-access-policies.md
       - Amazon Redshift Integration Guide: projects/aws-redshift-integration.md
       - SAML Troubleshooting Guide: projects/saml-troubleshooting.md
       - ĒMA Trellis Documentation Suite: projects/ema-trellis-app.md
       - Gloo Impact UX Writing: projects/gloo-impact-uxwriting.md
       - Gloo Microsite Generator Help Center: projects/gloo-microsite.md
-      - API Documentation: projects/api-doc.md
+      - Dream Journal API Reference: projects/dream-journal-api.md
+      - SoundDate API Reference: projects/api-doc.md
       - Assessment Studio Guide: projects/assessment-studio.md
       - SSH Key Blog Post: projects/ssh-key-blog-post.md
       - Identity Security White Paper: projects/identity-security-white-paper.md
