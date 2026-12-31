@@ -87,6 +87,96 @@
 
 
 /* ==========================================
+   PORTFOLIO DROP-DOWN MENU
+   Desktop only. Small screens use the slide-out menu.
+   ========================================== */
+
+/* The theme clips the menu bar, which would hide the drop-down */
+.md-tabs,
+.md-tabs__list {
+  overflow: visible;
+  contain: none;
+}
+
+.tabs-dropdown {
+  position: relative;
+}
+
+.tabs-dropdown > .md-tabs__link::after {
+  content: "";
+  align-self: center;
+
+  width: 0.3rem;
+  height: 0.3rem;
+  margin: -0.15rem 0 0 0.4rem;
+
+  border: solid currentcolor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.tabs-dropdown__menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 5;
+
+  min-width: 11rem;
+  margin: 0;
+  padding: 0.3rem 0;
+
+  background: var(--banner-bg);
+  border: 2px solid #ffffff;
+  list-style: none;
+
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.15s, visibility 0.15s;
+}
+
+.tabs-dropdown:hover > .tabs-dropdown__menu,
+.tabs-dropdown:focus-within > .tabs-dropdown__menu {
+  visibility: visible;
+  opacity: 1;
+}
+
+.md-tabs[hidden] .tabs-dropdown__menu {
+  display: none;
+}
+
+.tabs-dropdown__link {
+  display: block;
+  padding: 0.6rem 0.8rem;
+
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+
+  color: #ffffff;
+}
+
+.tabs-dropdown__link--active {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.tabs-dropdown__link:hover,
+.tabs-dropdown__link:focus {
+  background: #ffffff;
+  color: #000000;
+}
+
+/* In the left sidebar, list only the current section's projects */
+@media screen and (min-width: 76.25em) {
+  .md-nav--lifted .md-nav__item--section:not(.md-nav__item--active) {
+    display: none;
+  }
+}
+
+
+/* ==========================================
    BUTTONS
    ========================================== */
 
