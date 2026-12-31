@@ -1,0 +1,35 @@
+{#-
+  Overrides the Material theme's tabs partial so that a menu item containing
+  sections (Portfolio) shows those sections in a drop-down.
+-#}
+{% import "partials/tabs-item.html" as item with context %}
+{% macro first_url(nav_item) %}
+  {%- if nav_item.children -%}
+    {{ first_url(nav_item.children | first) }}
+  {%- else -%}
+    {{ nav_item.url | url }}
+  {%- endif -%}
+{% endmacro %}
+<nav class="md-tabs" aria-label="{{ lang.t('tabs') }}" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      {% for nav_item in nav.items %}
+        {% set sections = (nav_item.children or []) | selectattr("children") | list %}
+        {% if sections %}
+          <li class="md-tabs__item tabs-dropdown{% if nav_item.active %} md-tabs__item--active{% endif %}">
+            <a href="{{ first_url(nav_item) }}" class="md-tabs__link">{{ nav_item.title }}</a>
+            <ul class="tabs-dropdown__menu">
+              {% for section in sections %}
+                <li>
+                  <a href="{{ first_url(section) }}" class="tabs-dropdown__link{% if section.active %} tabs-dropdown__link--active{% endif %}">{{ section.title }}</a>
+                </li>
+              {% endfor %}
+            </ul>
+          </li>
+        {% else %}
+          {{ item.render(nav_item) }}
+        {% endif %}
+      {% endfor %}
+    </ul>
+  </div>
+</nav>
