@@ -51,6 +51,7 @@ nav:
           - SSH Key Blog Post: projects/ssh-key-blog-post.md
           - Identity Security White Paper: projects/identity-security-white-paper.md
       - Building with AI:
+          - Automating Article Updates: projects/automating-article-updates.md
           - Improving Workflows with Claude Code: projects/release-tracker-automation.md
           - Increasing Productivity with ChatGPT: projects/ai-release-tracking.md
   - Contact: contact.md
